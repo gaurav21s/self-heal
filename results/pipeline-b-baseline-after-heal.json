@@ -1,0 +1,91 @@
+{
+  "at": "2026-07-18T14:54:07.451311+00:00",
+  "pipeline": "B",
+  "mode": "realtime",
+  "target": "https://rosy-ponder-etpx.here.now/",
+  "collector_id": "c_mrqgvmg7t7uxx2mug",
+  "trigger": {
+    "response_id": "d2t1784386440960rq5ek0hrv9e",
+    "how_to_use": "https://docs.brightdata.com/scraping-automation/web-scraper-ide/initiate-collection-and-delivery-options"
+  },
+  "records": [
+    {
+      "title": "Orbit Wireless Headphones",
+      "price": {
+        "value": 79.99,
+        "currency": "USD",
+        "symbol": "$"
+      },
+      "published_at": "Added 18 Jul 2026",
+      "link": "https://rosy-ponder-etpx.here.now/products/orbit",
+      "input": {
+        "url": "https://rosy-ponder-etpx.here.now/"
+      }
+    },
+    {
+      "title": "Field Notes Notebook",
+      "price": {
+        "value": 12.5,
+        "currency": "USD",
+        "symbol": "$"
+      },
+      "published_at": "Added 17 Jul 2026",
+      "link": "https://rosy-ponder-etpx.here.now/products/field-notes",
+      "input": {
+        "url": "https://rosy-ponder-etpx.here.now/"
+      }
+    },
+    {
+      "title": "Drift Linen Tote",
+      "price": {
+        "value": 34,
+        "currency": "USD",
+        "symbol": "$"
+      },
+      "published_at": "Added 15 Jul 2026",
+      "link": "https://rosy-ponder-etpx.here.now/products/drift-tote",
+      "input": {
+        "url": "https://rosy-ponder-etpx.here.now/"
+      }
+    },
+    {
+      "title": "Tidal Desk Lamp",
+      "price": {
+        "value": 128,
+        "currency": "USD",
+        "symbol": "$"
+      },
+      "published_at": "Added 13 Jul 2026",
+      "link": "https://rosy-ponder-etpx.here.now/products/tidal-lamp",
+      "input": {
+        "url": "https://rosy-ponder-etpx.here.now/"
+      }
+    },
+    {
+      "title": "Ember Travel Flask",
+      "price": {
+        "value": 26.75,
+        "currency": "USD",
+        "symbol": "$"
+      },
+      "published_at": "Added 10 Jul 2026",
+      "link": "https://rosy-ponder-etpx.here.now/products/ember-flask",
+      "input": {
+        "url": "https://rosy-ponder-etpx.here.now/"
+      }
+    },
+    {
+      "title": "Analog Alarm Clock",
+      "price": {
+        "value": 46,
+        "currency": "USD",
+        "symbol": "$"
+      },
+      "published_at": "Added 08 Jul 2026",
+      "link": "https://rosy-ponder-etpx.here.now/products/analog-clock",
+      "input": {
+        "url": "https://rosy-ponder-etpx.here.now/"
+      }
+    }
+  ]
+}

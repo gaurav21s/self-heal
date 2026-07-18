@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Field & Form — Curated Objects</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap');
+    :root { --ink:#1d281d; --paper:#f6f2e8; --line:#c8c1ae; --sage:#adc3a4; --orange:#e45f33; --cream:#fffdf7; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:var(--paper); font-family:"DM Mono", monospace; }
+    .masthead { padding:28px clamp(22px,6vw,94px) 24px; border-bottom:1px solid var(--ink); display:flex; justify-content:space-between; align-items:flex-end; gap:18px; }
+    .kicker, .catalog-count { text-transform:uppercase; font-size:11px; letter-spacing:.09em; }
+    h1 { font:700 clamp(42px,7vw,90px)/.86 "Fraunces", Georgia, serif; letter-spacing:-.07em; margin:9px 0 0; }
+    .masthead p { margin:0; max-width:270px; font-size:12px; line-height:1.55; }
+    .intro { display:grid; grid-template-columns:1fr auto; gap:20px; padding:17px clamp(22px,6vw,94px); border-bottom:1px solid var(--line); }
+    .intro strong { color:var(--orange); font-weight:500; }
+    .catalog { padding:0 clamp(22px,6vw,94px) 72px; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .listing-card { min-height:270px; padding:26px 22px 20px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); display:flex; flex-direction:column; position:relative; background:transparent; transition:background .25s ease, transform .25s ease; }
+    .listing-card:nth-child(3n+1) { border-left:1px solid var(--line); }
+    .listing-card:hover { background:var(--cream); transform:translateY(-4px); }
+    .tag { font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:#536451; }
+    .title { font:600 clamp(24px,2.6vw,38px)/.98 "Fraunces", Georgia, serif; letter-spacing:-.045em; margin:30px 0 auto; max-width:12ch; }
+    .price { font:500 20px/1 "DM Mono", monospace; color:var(--orange); margin:28px 0 10px; }
+    .details { color:var(--ink); font-size:11px; text-decoration:none; border-top:1px solid var(--ink); padding-top:10px; display:flex; justify-content:space-between; }
+    .details::after { content:"↗"; font-size:16px; line-height:.6; }
+    time { font-size:10px; color:#536451; display:block; margin-top:9px; }
+    footer { background:var(--ink); color:var(--paper); padding:20px clamp(22px,6vw,94px); font-size:11px; display:flex; justify-content:space-between; gap:16px; }
+    @media (max-width:720px) { .catalog { grid-template-columns:repeat(2,1fr); } .listing-card:nth-child(3n+1) { border-left:0; } .listing-card:nth-child(2n+1) { border-left:1px solid var(--line); } .masthead { align-items:flex-start; flex-direction:column; } }
+    @media (max-width:460px) { .catalog { grid-template-columns:1fr; } .listing-card { border-left:1px solid var(--line) !important; } .intro { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header class="masthead"><div><span class="kicker">Issue No. 04 / Object Registry</span><h1>Field &amp; Form</h1></div><p>Small-batch tools, paper goods, and domestic oddities selected for a slower desk.</p></header>
+  <section class="intro"><span><strong>06 objects.</strong> Honest materials, useful shapes.</span><span class="catalog-count">Summer edition / 2026</span></section>
+  <main class="catalog" aria-label="Curated product listings">
+    <article class="listing-card" data-eval-card><span class="tag">Audio / 01</span><h2 class="title" data-eval-field="title">Orbit Wireless Headphones</h2><span class="price" data-eval-field="price">$79.99</span><a class="details" data-eval-field="link" href="/products/orbit">View object</a><time datetime="2026-07-18" data-eval-field="published_at">Added 18 Jul 2026</time></article>
+    <article class="listing-card" data-eval-card><span class="tag">Paper / 02</span><h2 class="title" data-eval-field="title">Field Notes Notebook</h2><span class="price" data-eval-field="price">$12.50</span><a class="details" data-eval-field="link" href="/products/field-notes">View object</a><time datetime="2026-07-17" data-eval-field="published_at">Added 17 Jul 2026</time></article>
+    <article class="listing-card" data-eval-card><span class="tag">Carry / 03</span><h2 class="title" data-eval-field="title">Drift Linen Tote</h2><span class="price" data-eval-field="price">$34.00</span><a class="details" data-eval-field="link" href="/products/drift-tote">View object</a><time datetime="2026-07-15" data-eval-field="published_at">Added 15 Jul 2026</time></article>
+    <article class="listing-card" data-eval-card><span class="tag">Light / 04</span><h2 class="title" data-eval-field="title">Tidal Desk Lamp</h2><span class="price" data-eval-field="price">$128.00</span><a class="details" data-eval-field="link" href="/products/tidal-lamp">View object</a><time datetime="2026-07-13" data-eval-field="published_at">Added 13 Jul 2026</time></article>
+    <article class="listing-card" data-eval-card><span class="tag">Kitchen / 05</span><h2 class="title" data-eval-field="title">Ember Travel Flask</h2><span class="price" data-eval-field="price">$26.75</span><a class="details" data-eval-field="link" href="/products/ember-flask">View object</a><time datetime="2026-07-10" data-eval-field="published_at">Added 10 Jul 2026</time></article>
+    <article class="listing-card" data-eval-card><span class="tag">Time / 06</span><h2 class="title" data-eval-field="title">Analog Alarm Clock</h2><span class="price" data-eval-field="price">$46.00</span><a class="details" data-eval-field="link" href="/products/analog-clock">View object</a><time datetime="2026-07-08" data-eval-field="published_at">Added 08 Jul 2026</time></article>
+  </main>
+  <footer><span>Field &amp; Form / Curated for useful hours</span><span>Inventory is illustrative.</span></footer>
+</body>
+</html>

@@ -1,0 +1,55 @@
+{
+  "at": "2026-07-18T14:50:04.167558+00:00",
+  "pipeline": "B",
+  "mode": "realtime",
+  "target": "https://rosy-ponder-etpx.here.now/",
+  "collector_id": "c_mrqgvmg7t7uxx2mug",
+  "trigger": {
+    "response_id": "d2t1784386197681rl8t5b2nv668",
+    "how_to_use": "https://docs.brightdata.com/scraping-automation/web-scraper-ide/initiate-collection-and-delivery-options"
+  },
+  "records": [
+    {
+      "input": {
+        "url": "https://rosy-ponder-etpx.here.now/"
+      },
+      "error": "The navigation resulted in a dead page (404 status code)",
+      "error_code": "dead_page"
+    },
+    {
+      "input": {
+        "url": "https://rosy-ponder-etpx.here.now/"
+      },
+      "error": "The navigation resulted in a dead page (404 status code)",
+      "error_code": "dead_page"
+    },
+    {
+      "input": {
+        "url": "https://rosy-ponder-etpx.here.now/"
+      },
+      "error": "The navigation resulted in a dead page (404 status code)",
+      "error_code": "dead_page"
+    },
+    {
+      "input": {
+        "url": "https://rosy-ponder-etpx.here.now/"
+      },
+      "error": "The navigation resulted in a dead page (404 status code)",
+      "error_code": "dead_page"
+    },
+    {
+      "input": {
+        "url": "https://rosy-ponder-etpx.here.now/"
+      },
+      "error": "The navigation resulted in a dead page (404 status code)",
+      "error_code": "dead_page"
+    },
+    {
+      "input": {
+        "url": "https://rosy-ponder-etpx.here.now/"
+      },
+      "error": "The navigation resulted in a dead page (404 status code)",
+      "error_code": "dead_page"
+    }
+  ]
+}

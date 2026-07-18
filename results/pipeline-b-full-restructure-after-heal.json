@@ -1,0 +1,91 @@
+{
+  "at": "2026-07-18T15:01:30.845766+00:00",
+  "pipeline": "B",
+  "mode": "realtime",
+  "target": "https://rustic-tangle-mme7.here.now/",
+  "collector_id": "c_mrqgvmg7t7uxx2mug",
+  "trigger": {
+    "response_id": "d2t1784386824986r6kov6drpds8",
+    "how_to_use": "https://docs.brightdata.com/scraping-automation/web-scraper-ide/initiate-collection-and-delivery-options"
+  },
+  "records": [
+    {
+      "title": "Orbit Wireless Headphones",
+      "price": {
+        "value": 79.99,
+        "currency": "USD",
+        "symbol": "$"
+      },
+      "published_at": "18 Jul 2026",
+      "link": "https://rustic-tangle-mme7.here.now/products/orbit",
+      "input": {
+        "url": "https://rustic-tangle-mme7.here.now/"
+      }
+    },
+    {
+      "title": "Field Notes Notebook",
+      "price": {
+        "value": 12.5,
+        "currency": "USD",
+        "symbol": "$"
+      },
+      "published_at": "17 Jul 2026",
+      "link": "https://rustic-tangle-mme7.here.now/products/field-notes",
+      "input": {
+        "url": "https://rustic-tangle-mme7.here.now/"
+      }
+    },
+    {
+      "title": "Drift Linen Tote",
+      "price": {
+        "value": 34,
+        "currency": "USD",
+        "symbol": "$"
+      },
+      "published_at": "15 Jul 2026",
+      "link": "https://rustic-tangle-mme7.here.now/products/drift-tote",
+      "input": {
+        "url": "https://rustic-tangle-mme7.here.now/"
+      }
+    },
+    {
+      "title": "Tidal Desk Lamp",
+      "price": {
+        "value": 128,
+        "currency": "USD",
+        "symbol": "$"
+      },
+      "published_at": "13 Jul 2026",
+      "link": "https://rustic-tangle-mme7.here.now/products/tidal-lamp",
+      "input": {
+        "url": "https://rustic-tangle-mme7.here.now/"
+      }
+    },
+    {
+      "title": "Ember Travel Flask",
+      "price": {
+        "value": 26.75,
+        "currency": "USD",
+        "symbol": "$"
+      },
+      "published_at": "10 Jul 2026",
+      "link": "https://rustic-tangle-mme7.here.now/products/ember-flask",
+      "input": {
+        "url": "https://rustic-tangle-mme7.here.now/"
+      }
+    },
+    {
+      "title": "Analog Alarm Clock",
+      "price": {
+        "value": 46,
+        "currency": "USD",
+        "symbol": "$"
+      },
+      "published_at": "08 Jul 2026",
+      "link": "https://rustic-tangle-mme7.here.now/products/analog-clock",
+      "input": {
+        "url": "https://rustic-tangle-mme7.here.now/"
+      }
+    }
+  ]
+}

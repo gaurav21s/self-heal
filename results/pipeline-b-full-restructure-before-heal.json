@@ -1,0 +1,12 @@
+{
+  "at": "2026-07-18T14:57:56.108028+00:00",
+  "pipeline": "B",
+  "mode": "realtime",
+  "target": "https://rustic-tangle-mme7.here.now/",
+  "collector_id": "c_mrqgvmg7t7uxx2mug",
+  "trigger": {
+    "response_id": "d2t1784386669657rbt0adaulen",
+    "how_to_use": "https://docs.brightdata.com/scraping-automation/web-scraper-ide/initiate-collection-and-delivery-options"
+  },
+  "records": []
+}
